@@ -1,0 +1,6 @@
+pennylane>=0.35
+numpy
+pandas
+scikit-learn
+tensorflow     # only needed for "amplitude encoding mnist.py" (to fetch MNIST)
+certifi
